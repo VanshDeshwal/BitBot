@@ -187,7 +187,7 @@ The frontend is automatically deployed using GitHub Actions:
 
 1. Push changes to the `main` branch (frontend folder)
 2. GitHub Actions automatically builds and deploys
-3. Available at custom domain: `https://chat.vanshdeshwal.dev`
+3. Available at custom domain: `https://chat.deshwal.fyi`
 4. Also accessible at: `https://vanshdeshwal.github.io/BitBot`
 
 #### DNS Configuration

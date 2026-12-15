@@ -8,7 +8,7 @@ The frontend is automatically deployed to GitHub Pages using GitHub Actions when
 
 ### Custom Domain Configuration
 
-- **Domain**: `chat.vanshdeshwal.dev`
+- **Domain**: `chat.deshwal.fyi`
 - **CNAME file**: Located in `frontend/CNAME`
 
 ### DNS Configuration Required
@@ -46,7 +46,7 @@ The GitHub Action (`.github/workflows/deploy.yml`) will:
 
 3. **Deploy Process**:
    - Deploy to GitHub Pages
-   - Available at `https://chat.vanshdeshwal.dev`
+   - Available at `https://chat.deshwal.fyi`
 
 ### Local Development
 
@@ -63,7 +63,7 @@ Then access at `http://localhost:8080`
 
 ### Production URLs
 
-- **Custom Domain**: https://chat.vanshdeshwal.dev
+- **Custom Domain**: https://chat.deshwal.fyi
 - **GitHub Domain**: https://vanshdeshwal.github.io/BitBot
 
 Both URLs will serve the same content, but the custom domain provides a professional appearance.
